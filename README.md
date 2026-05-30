@@ -1,6 +1,6 @@
 # Hi, I'm Abhik
 
-First-year engineering student.
+Going to college in few months.
 
 ## Currently Learning
 
